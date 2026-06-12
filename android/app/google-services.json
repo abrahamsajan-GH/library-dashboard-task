@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "730126332279",
+    "project_id": "november-drizzles",
+    "storage_bucket": "november-drizzles.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:730126332279:android:3ce2270eae25ac6587b172",
+        "android_client_info": {
+          "package_name": "com.example.flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAM-cBDT9WyBeCm60-DWDX7P2x1pPF00Ck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
